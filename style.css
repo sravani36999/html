@@ -1,0 +1,42 @@
+
+#heading {
+    color: green;
+}
+
+.class {
+    height: 200px;
+    width: 200px;
+    align-items: center;
+}
+
+.heading {
+    color: red;
+    text-align: center;
+    text-decoration: underline;
+    font-weight: 900;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    line-height: 3;
+    text-transform: capitalize;
+}
+button {
+    background-color: green ;
+}
+
+#box {
+    background-color: blue;
+}
+
+.profile {
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border: 2px dotted;
+    border-radius: 50%;
+}
+
+h1{
+    display: block;
+    /*visibility: hidden;*/
+    opacity: ;
+}

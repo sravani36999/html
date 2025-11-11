@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <label>Are you a student</label>
+    <select id="studentStatus" onchange="toggleStudentFields()">
+        <option value="no">No</option>
+        <option value="yes">Yes</option>
+    </select>
+    <div id="studentFeilds" style="display: none;">
+        <label>College Name:</label>
+        <input type="text" id="schoolName" required>
+
+        <label>Student Id:</label>
+        <input type="text" id="schoolId" required>
+    </div>
+
+
+    <script>
+        function toggleStudentFields() {
+            const studentStatus = document.getElementById("studentStatus").value;
+            const studentFeilds = document.getElementById("studentFeilds");
+
+            if (studentStatus === "yes") {
+                studentFeilds.style.display = "block";
+            } else {
+                studentFeilds.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+
+</html>

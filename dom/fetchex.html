@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #productData {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            justify-content: row;
+            align-items: center;
+            background: lavender;
+            margin: 20px;
+        }
+
+        .productCard {
+            display: flex;
+            flex-direction: column;
+            border: 2px solid rgb(193, 194, 195);
+            border-radius: 10px;
+            min-height: 250px;
+            min-width: 250px;
+            margin: 10px;
+
+        }
+
+        .image-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 180px;
+            width: 100%;
+            background-color: whitesmoke;
+            border-radius: 8px;
+        }
+
+        h3 {
+            color: green;
+        }
+
+        .image {
+            height: 200px;
+            width: 200px;
+        }
+
+        .itemDeatils {
+            background-color: rgba(224, 222, 222, 0.868);
+            padding-left: 10px;
+            height: 220px;
+            border-radius: 8px;
+        }
+
+
+        .image {
+            height: 100px;
+            width: 100px;
+        }
+
+        /* #fetchBtn {
+            color: aliceblue;
+            background: rgb(73, 73, 242);
+        } */
+    </style>
+</head>
+
+<body>
+    <h1>Products</h1>
+    
+    <button id="fetchBtn">Fetch Data</button>
+    <div id="productData"></div>
+
+    <script src="fetchscript.js"></script>
+</body>
+
+</html>
